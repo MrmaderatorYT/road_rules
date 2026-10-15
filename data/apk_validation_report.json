@@ -1,0 +1,16 @@
+{
+  "apk_bytes": 48681402,
+  "apk_sha256": "6101c923f1baec555313dda5936ddf547a8f733ad84a8284ed34d99f182be5e0",
+  "database_sha256": "efd3201ce563e5e2b5a7be9d903b436f2b5a5ac23ef2b4e26fce011baa9685be",
+  "embedded_database_matches_validated_source": true,
+  "embedded_images_verified": 1166,
+  "question_guidance_verified": 70,
+  "topic_references_verified": 65,
+  "zip_integrity": "ok",
+  "android_lint_errors": 0,
+  "instrumentation_tests_compiled": true,
+  "instrumentation_tests_executed": true,
+  "device_tests_passed": 27,
+  "unit_logic_tests_passed": 18,
+  "version_name": "1.1"
+}

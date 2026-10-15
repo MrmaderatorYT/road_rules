@@ -1,0 +1,1167 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-10-15",
+  "bank_version": "Наказ ГСЦ МВС від 29.10.2025 № 225",
+  "bank_questions_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+  "topic_reference_count": 65,
+  "question_explanation_count": 70,
+  "topics": [
+    {
+      "topic_id": 1,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Загальні положення"
+    },
+    {
+      "topic_id": 2,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 2",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/2",
+      "reference_text": "Обов'язки і права водіїв механічних транспортних засобів"
+    },
+    {
+      "topic_id": 3,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 3",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/3",
+      "reference_text": "Рух транспортних засобів із спеціальними сигналами"
+    },
+    {
+      "topic_id": 4,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/4",
+      "reference_text": "Обов'язки і права пішоходів"
+    },
+    {
+      "topic_id": 5,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 5",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/5",
+      "reference_text": "Обов'язки і права пасажирів"
+    },
+    {
+      "topic_id": 6,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 6",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Вимоги до велосипедистів"
+    },
+    {
+      "topic_id": 7,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 7",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/7",
+      "reference_text": "Вимоги до осіб, які керують гужовим транспортом, і погоничів тварин"
+    },
+    {
+      "topic_id": 8,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 8",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/8",
+      "reference_text": "Регулювання дорожнього руху (регульовані перехрестя)"
+    },
+    {
+      "topic_id": 9,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 8",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/8",
+      "reference_text": "Регулювання дорожнього руху (нерегульовані перехрестя)"
+    },
+    {
+      "topic_id": 10,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 9",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/9",
+      "reference_text": "Попереджувальні сигнали"
+    },
+    {
+      "topic_id": 11,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/10",
+      "reference_text": "Початок руху та зміна його напрямку"
+    },
+    {
+      "topic_id": 12,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 11",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/11",
+      "reference_text": "Розташування транспортних засобів на дорозі"
+    },
+    {
+      "topic_id": 13,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 12",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/12",
+      "reference_text": "Швидкість руху"
+    },
+    {
+      "topic_id": 14,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 13",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/13",
+      "reference_text": "Дистанція, інтервал, зустрічний роз'їзд"
+    },
+    {
+      "topic_id": 15,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 14",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/14",
+      "reference_text": "Обгін"
+    },
+    {
+      "topic_id": 16,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 15",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/15",
+      "reference_text": "Зупинка і стоянка"
+    },
+    {
+      "topic_id": 17,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 16",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/16",
+      "reference_text": "Проїзд перехресть (регульовані перехрестя)"
+    },
+    {
+      "topic_id": 18,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 16",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/16",
+      "reference_text": "Проїзд перехресть (нерегульовані перехрестя)"
+    },
+    {
+      "topic_id": 19,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 17",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/17",
+      "reference_text": "Переваги маршрутних транспортних засобів"
+    },
+    {
+      "topic_id": 20,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 18",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/18",
+      "reference_text": "Проїзд пішохідних переходів і зупинок транспортних засобів"
+    },
+    {
+      "topic_id": 21,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 19",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Користування зовнішніми світловими приладами"
+    },
+    {
+      "topic_id": 22,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 20",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/20",
+      "reference_text": "Рух через залізничні переїзди"
+    },
+    {
+      "topic_id": 23,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 21",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/21",
+      "reference_text": "Перевезення пасажирів"
+    },
+    {
+      "topic_id": 24,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 22",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/22",
+      "reference_text": "Перевезення вантажу"
+    },
+    {
+      "topic_id": 25,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 23",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/23",
+      "reference_text": "Буксирування та експлуатація транспортних составів"
+    },
+    {
+      "topic_id": 26,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 24",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/24",
+      "reference_text": "Навчальна їзда"
+    },
+    {
+      "topic_id": 27,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 25",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Рух транспортних засобів у колонах"
+    },
+    {
+      "topic_id": 28,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 26",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/26",
+      "reference_text": "Рух у житловій та пішохідній зоні"
+    },
+    {
+      "topic_id": 29,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 27",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/27",
+      "reference_text": "Рух по автомагістралях і дорогах для автомобілів"
+    },
+    {
+      "topic_id": 30,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 28",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Рух по гірських дорогах і на крутих спусках"
+    },
+    {
+      "topic_id": 31,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 29",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/29",
+      "reference_text": "Міжнародний рух"
+    },
+    {
+      "topic_id": 32,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 30",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/30",
+      "reference_text": "Номерні, розпізнавальні знаки, написи і позначення"
+    },
+    {
+      "topic_id": 33,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 31",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/31",
+      "reference_text": "Технічний стан транспортних засобів та їх обладнання"
+    },
+    {
+      "topic_id": 34,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 32",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/32",
+      "reference_text": "Окремі питання дорожнього руху, що потребують узгодження"
+    },
+    {
+      "topic_id": 35,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 33",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/33",
+      "reference_text": "Дорожні знаки"
+    },
+    {
+      "topic_id": 36,
+      "explanation": "",
+      "reference_title": "ПДР України · розділ 34",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/34",
+      "reference_text": "Дорожня розмітка"
+    },
+    {
+      "topic_id": 37,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 35, стор. 361",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=361",
+      "reference_text": "Основи безпечного водіння"
+    },
+    {
+      "topic_id": 38,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 36, стор. 404",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=404",
+      "reference_text": "Основи права в області дорожнього руху"
+    },
+    {
+      "topic_id": 39,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 37, стор. 405",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=405",
+      "reference_text": "Надання домедичної допомоги"
+    },
+    {
+      "topic_id": 40,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 38, стор. 414",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=414",
+      "reference_text": "Етика водіння, культура та відпочинок водія"
+    },
+    {
+      "topic_id": 41,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 39, стор. 417",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=417",
+      "reference_text": "Європротокол"
+    },
+    {
+      "topic_id": 42,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 40, стор. 419",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=419",
+      "reference_text": "Додаткові питання щодо категорій а1, а (загальні)"
+    },
+    {
+      "topic_id": 43,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 41, стор. 425",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=425",
+      "reference_text": "Додаткові питання щодо категорій а1, а (будова і терміни)"
+    },
+    {
+      "topic_id": 44,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 42, стор. 427",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=427",
+      "reference_text": "Додаткові питання щодо категорій а1, а (юридична відповідальність)"
+    },
+    {
+      "topic_id": 45,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 43, стор. 432",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=432",
+      "reference_text": "Додаткові питання щодо категорій а1, а (безпека)"
+    },
+    {
+      "topic_id": 46,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 44, стор. 438",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=438",
+      "reference_text": "Додаткові питання щодо категорій в1, в (загальні)"
+    },
+    {
+      "topic_id": 47,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 45, стор. 442",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=442",
+      "reference_text": "Додаткові питання щодо категорій в1, в (будова і терміни)"
+    },
+    {
+      "topic_id": 48,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 46, стор. 452",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=452",
+      "reference_text": "Додаткові питання щодо категорій в1, в (юридична відповідальність)"
+    },
+    {
+      "topic_id": 49,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 47, стор. 453",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=453",
+      "reference_text": "Додаткові питання щодо категорій в1, в (безпека)"
+    },
+    {
+      "topic_id": 50,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 48, стор. 454",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=454",
+      "reference_text": "Додаткові питання щодо категорій c1,c (загальні)"
+    },
+    {
+      "topic_id": 51,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 49, стор. 475",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=475",
+      "reference_text": "Додаткові питання щодо категорій c1,c (будова і терміни)"
+    },
+    {
+      "topic_id": 52,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 50, стор. 482",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=482",
+      "reference_text": "Додаткові питання щодо категорій c1,c (юридична відповідальність)"
+    },
+    {
+      "topic_id": 53,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 51, стор. 484",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=484",
+      "reference_text": "Додаткові питання щодо категорій c1,c (безпека)"
+    },
+    {
+      "topic_id": 54,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 52, стор. 492",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=492",
+      "reference_text": "Додаткові питання щодо категорій d1, d (загальні)"
+    },
+    {
+      "topic_id": 55,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 53, стор. 507",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=507",
+      "reference_text": "Додаткові питання щодокатегорійd1, d (будова і терміни)"
+    },
+    {
+      "topic_id": 56,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 54, стор. 513",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=513",
+      "reference_text": "Додаткові питання щодо категорій d1, d (юридична відповідальність)"
+    },
+    {
+      "topic_id": 57,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 55, стор. 518",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=518",
+      "reference_text": "Додаткові питання щодо категорій d1, d (безпека)"
+    },
+    {
+      "topic_id": 58,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 56, стор. 523",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=523",
+      "reference_text": "Додаткові питання щодо категорій be, c1e, ce, d1e, de (загальні)"
+    },
+    {
+      "topic_id": 59,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 57, стор. 527",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=527",
+      "reference_text": "Додаткові питання щодо категорій be, c1e, ce, d1e, de (будова и терміни)"
+    },
+    {
+      "topic_id": 60,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 58, стор. 528",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=528",
+      "reference_text": "Додаткові питання щодо категорій be, c1e, ce, d1e, de (юридична відповільність)"
+    },
+    {
+      "topic_id": 61,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 59, стор. 529",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=529",
+      "reference_text": "Додаткові питання щодо категорій be, c1e, ce, d1e, de (безпека)"
+    },
+    {
+      "topic_id": 62,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 60, стор. 531",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=531",
+      "reference_text": "Додаткові питання щодо категорії t (загальні)"
+    },
+    {
+      "topic_id": 63,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 61, стор. 534",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=534",
+      "reference_text": "Додаткові питання щодо категорії т (будова і терміни)"
+    },
+    {
+      "topic_id": 64,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 62, стор. 535",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=535",
+      "reference_text": "Додаткові питання щодо категорії т (юридична відповільність)"
+    },
+    {
+      "topic_id": 65,
+      "explanation": "",
+      "reference_title": "ГСЦ МВС · розділ 63, стор. 538",
+      "reference_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/POLOTNO-NAKAZ_04_09_2025%20%281%29.pdf#page=538",
+      "reference_text": "Додаткові питання щодо категорії т (безпека)"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": 1001,
+      "explanation": "Трамвайну колію визначають її призначення для рейкового транспорту та межі: спеціальне вимощення або дорожня розмітка.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "8418f05897040bacdd3c631595aef492953540c11764392450ef6bdeb4307742"
+    },
+    {
+      "question_id": 1002,
+      "explanation": "Трамвайну колію визначають її призначення для рейкового транспорту та межі: спеціальне вимощення або дорожня розмітка.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "e17054bcd394a91eb74688e2f49a9f0da12a51337544f7dfdf1e9c4d9e4079be"
+    },
+    {
+      "question_id": 1004,
+      "explanation": "Велосипедна смуга проходить у межах проїзної частини. Велосипедна доріжка, на відміну від смуги, розташована поза нею.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "a05d004909c3b32c7c945c5865e6d5b73aec318ff19281b4cb4796e261ce06cf"
+    },
+    {
+      "question_id": 1005,
+      "explanation": "Призначення проїзної частини у визначенні ПДР — рух нерейкових транспортних засобів.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "06315ee19616a01bd5c05d453c1f1e8e5c9d375a22382ab7be9feb7fb4bab9e1"
+    },
+    {
+      "question_id": 1006,
+      "explanation": "Дати дорогу означає утриматися від руху або маневру, який змусить учасника з перевагою змінити швидкість чи напрямок.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "14e8b36fb6fec4107a81b49884d610bd0e2939b2ed6f18165eab6d46fc231407"
+    },
+    {
+      "question_id": 1007,
+      "explanation": "Для смуги руху встановлено мінімальну ширину 2,75 м. Розмітка може бути відсутня: це не скасовує існування смуги.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "4be554378890f074facbee3bfb6f9457f59736cbefe42e0be408ab78de2931c3"
+    },
+    {
+      "question_id": 1008,
+      "explanation": "Поняття учасника руху охоплює пішоходів, водіїв, пасажирів, велосипедистів, погоничів тварин та осіб у кріслах колісних.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "87367ed219e21b05c83ad0fcf4880d502e70731419f1b78ace272b222fc4a034"
+    },
+    {
+      "question_id": 4003,
+      "explanation": "На тротуарі та пішохідній доріжці пішоходи тримаються правого боку.",
+      "reference_title": "ПДР України · пункт 4.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/4",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "4.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "32f9dfbeb2844900c688c4a4b098d590f40af7d5bdd6190e2b3514fdc4dda58e"
+    },
+    {
+      "question_id": 4004,
+      "explanation": "Рух краєм проїзної частини можливий, коли немає придатних тротуару, доріжки та узбіччя; потрібно бути обережним і не заважати іншим.",
+      "reference_title": "ПДР України · пункт 4.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/4",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "4.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "1850020088bf782eb32756cf40dc9e38b0d5a7ab7c4500080971f502b1eca957"
+    },
+    {
+      "question_id": 5001,
+      "explanation": "Посадку та висадку з боку суміжної смуги руху заборонено навіть за умови, що водій не бачить перешкод.",
+      "reference_title": "ПДР України · пункт 5.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/5",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "5.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "19d51a9f3ee3420b434769e20e150ad0e521e95a84faf21a766da41225e38b26"
+    },
+    {
+      "question_id": 5002,
+      "explanation": "Пасажир має всі перелічені права: безпечне перевезення, відшкодування збитків і своєчасну точну інформацію про рух.",
+      "reference_title": "ПДР України · пункт 5.5",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/5",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "5.5",
+      "checked_on": "2026-10-15",
+      "question_sha256": "27f548e2fc5452a61ee9f79c3bcb3af941caccfa6b2feba364de298c98f1642d"
+    },
+    {
+      "question_id": 5003,
+      "explanation": "Пасажир причетного до ДТП транспортного засобу допомагає потерпілим, повідомляє поліцію та залишається до прибуття поліцейських.",
+      "reference_title": "ПДР України · пункт 5.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/5",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "5.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "bb77dd1b7314739d799bcf3e1e74dd7ea995e9cc147bb15aaccf1944125bf6ab"
+    },
+    {
+      "question_id": 5004,
+      "explanation": "Пасажирам заборонено використовувати підніжки й виступи транспортного засобу для їзди.",
+      "reference_title": "ПДР України · пункт 5.3 в",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/5",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "5.3 в",
+      "checked_on": "2026-10-15",
+      "question_sha256": "30d5a8b781b41d2ad39648e7dcb950b9583fd151c3f874bc086654f9ae6ef40f"
+    },
+    {
+      "question_id": 5005,
+      "explanation": "Перед відкриванням дверей пасажир має переконатися, що транспортний засіб уже зупинився у відповідному місці.",
+      "reference_title": "ПДР України · пункт 5.3 б",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/5",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "5.3 б",
+      "checked_on": "2026-10-15",
+      "question_sha256": "b43f1ceaddccf338b07c8935216dbc4e68d234722c2081fa5365c484a77ff1bd"
+    },
+    {
+      "question_id": 6001,
+      "explanation": "На перетині велосипедної доріжки з дорогою поза перехрестям велосипедист поступається транспортним засобам, що рухаються дорогою.",
+      "reference_title": "ПДР України · пункт 6.5",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.5",
+      "checked_on": "2026-10-15",
+      "question_sha256": "d1f25bb95e81b7d57a311c100ddc211485940eafad1c543b3f70bcc4eb28a3d7"
+    },
+    {
+      "question_id": 6002,
+      "explanation": "Перевезення пасажирів заборонене; виняток — дитина до 7 років на додатковому сидінні з надійно закріпленими підніжками.",
+      "reference_title": "ПДР України · пункт 6.6 д",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.6 д",
+      "checked_on": "2026-10-15",
+      "question_sha256": "0b8d8c3536aaab5c84e45a928167b454461ec69d255d8216150adc2c1a7522bf"
+    },
+    {
+      "question_id": 6003,
+      "explanation": "Велосипедисту заборонено триматися за інший транспортний засіб, відпускати кермо або знімати ноги з педалей під час руху.",
+      "reference_title": "ПДР України · пункт 6.6 г, ґ",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.6 г, ґ",
+      "checked_on": "2026-10-15",
+      "question_sha256": "c03a8eab409acecefde183d47bc60f31ebf2a059dc9fd8598293e0f2c14334e6"
+    },
+    {
+      "question_id": 6004,
+      "explanation": "Виняток для руху тротуаром стосується дітей до 7 років на дитячих велосипедах під наглядом дорослих.",
+      "reference_title": "ПДР України · пункт 6.6 в",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.6 в",
+      "checked_on": "2026-10-15",
+      "question_sha256": "8ed59144424c782406ef6ee73726ed032e7f81e608ad4e97cb7280257f0550c6"
+    },
+    {
+      "question_id": 6005,
+      "explanation": "Якщо поряд облаштована велосипедна доріжка, велосипедисту заборонено їхати проїзною частиною.",
+      "reference_title": "ПДР України · пункт 6.6 б",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.6 б",
+      "checked_on": "2026-10-15",
+      "question_sha256": "16f88451a35d7d4df7ebcf31c1c4c9008db89a1cef3531b80216122e50c6c42f"
+    },
+    {
+      "question_id": 6006,
+      "explanation": "Несправні гальма чи звуковий сигнал забороняють рух. У темряві й за недостатньої видимості також потрібні світлоповертачі та ввімкнений ліхтар.",
+      "reference_title": "ПДР України · пункт 6.6 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.6 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "91812298dfb5e73fed280b4e609b62d6472e7f7a7952bf59cb678db00adba2fc"
+    },
+    {
+      "question_id": 6007,
+      "explanation": "Вантаж на велосипеді не повинен утруднювати керування або створювати перешкоди іншим учасникам руху.",
+      "reference_title": "ПДР України · пункт 6.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "6b13ac852d4b5942bbc1df60cc08fc741ae9b89cebafc0e7630d97eb26d2606a"
+    },
+    {
+      "question_id": 6008,
+      "explanation": "Колону ділять на групи до 10 велосипедистів; між групами залишають 80–100 м.",
+      "reference_title": "ПДР України · пункт 6.3",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/6",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "6.3",
+      "checked_on": "2026-10-15",
+      "question_sha256": "c2b0b1a810b6ba7f7286cf0e17e269413ef63d78b8d188b903ec3a1dc2f0913a"
+    },
+    {
+      "question_id": 10001,
+      "explanation": "У світлу пору доби рух у колоні потребує ввімкненого ближнього світла фар.",
+      "reference_title": "ПДР України · пункт 9.8 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/9",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "9.8 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "5512f8846b25a003541ecced59a75e66c3408af2933568642c770ec054c314d7"
+    },
+    {
+      "question_id": 10003,
+      "explanation": "Якщо аварійна сигналізація на буксированому автомобілі не працює, позаду закріплюють знак аварійної зупинки або миготливий червоний ліхтар.",
+      "reference_title": "ПДР України · пункт 9.11 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/9",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "9.11 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "0727367a387edda87786854b6472a2c503795573c64ed1ef741e06e68427a2d8"
+    },
+    {
+      "question_id": 10004,
+      "explanation": "При зупинці колони на дорозі аварійну сигналізацію вмикають на всіх механічних транспортних засобах колони.",
+      "reference_title": "ПДР України · пункт 9.9 д",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/9",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "9.9 д",
+      "checked_on": "2026-10-15",
+      "question_sha256": "b678bfd564428ae962295d785a58d6c0b557477e0a50558972b9458a189bf4cf"
+    },
+    {
+      "question_id": 10005,
+      "explanation": "У населеному пункті знак ставлять на безпечній відстані, щонайменше 20 м. Поза населеним пунктом мінімум становить 40 м.",
+      "reference_title": "ПДР України · пункт 9.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/9",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "9.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "16d1cee1c862d8b5f1d5eb19dd37b80a6b648e3c31faa19ba840b4e200524fa3"
+    },
+    {
+      "question_id": 10007,
+      "explanation": "Місце ДТП позначають аварійною сигналізацією та знаком аварійної зупинки або миготливим червоним ліхтарем.",
+      "reference_title": "ПДР України · пункт 9.9 е; 9.10 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/9",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "9.9 е; 9.10 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "5028343e24c9c16ba788a96883c6923691f998c6d8deea04513908e5c1f0767b"
+    },
+    {
+      "question_id": 13002,
+      "explanation": "Поза населеними пунктами для водія зі стажем до двох років діє окрема межа — 70 км/год.",
+      "reference_title": "ПДР України · пункт 12.6 б",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/12",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "12.6 б",
+      "checked_on": "2026-10-15",
+      "question_sha256": "5711efe1c355ea3a19dba263eaeb2a096982594c96b38de45ee74186f807dcce"
+    },
+    {
+      "question_id": 13003,
+      "explanation": "Для легкового автомобіля без додаткових обмежень на автомагістралі встановлено межу 130 км/год. Обмеження знаками також обов’язкові.",
+      "reference_title": "ПДР України · пункт 12.6 ґ",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/12",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "12.6 ґ",
+      "checked_on": "2026-10-15",
+      "question_sha256": "07d4ec7bcebe33fb9e95ee91b55b4c4e50aaaef36e1a711c9c0b4db3a03901c9"
+    },
+    {
+      "question_id": 13005,
+      "explanation": "Поза населеними пунктами окремі проїзні частини з розділювальною смугою дозволяють до 110 км/год для транспортних засобів без спеціальних обмежень.",
+      "reference_title": "ПДР України · пункт 12.6 ґ",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/12",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "12.6 ґ",
+      "checked_on": "2026-10-15",
+      "question_sha256": "c7d3a12f0e22fd987d7787b536d0b916dde4054f74f62bb000dcfe7f25b3d37f"
+    },
+    {
+      "question_id": 21001,
+      "explanation": "Темна пора доби триває від заходу до сходу сонця; освітленість конкретної вулиці не змінює цього визначення.",
+      "reference_title": "ПДР України · пункт 1.10",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/1",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "1.10",
+      "checked_on": "2026-10-15",
+      "question_sha256": "82b628499a7120e67591b907f4a2514f02f674c4ea1730961dd548daa5961cf2"
+    },
+    {
+      "question_id": 21002,
+      "explanation": "Коли зустрічні фари погіршують видимість, швидкість знижують відповідно до фактичної видимості дороги.",
+      "reference_title": "ПДР України · пункт 19.3",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.3",
+      "checked_on": "2026-10-15",
+      "question_sha256": "f7a948aae58f9f0f6f7becb3115f848f08fa89a9360d5a018dd1e9ac4e8affe9"
+    },
+    {
+      "question_id": 21003,
+      "explanation": "При зупинці на дорозі в темряві автомобіль має позначатися габаритними або стоянковими ліхтарями.",
+      "reference_title": "ПДР України · пункт 19.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "761c940b489f6407366aaac5f0a12a6f6426518917b7e1a9a367d2267b9e30af"
+    },
+    {
+      "question_id": 21004,
+      "explanation": "Вимушена зупинка в темряві потребує аварійної сигналізації додатково до габаритних або стоянкових ліхтарів.",
+      "reference_title": "ПДР України · пункт 19.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "cba18439d8e3985b0cfff62340dd1b32d314a21ffd2cfad3a6ce19f90e3411de"
+    },
+    {
+      "question_id": 21005,
+      "explanation": "За недостатньої видимості потрібні габаритні або стоянкові ліхтарі; додатково дозволені ближнє світло чи протитуманні прилади.",
+      "reference_title": "ПДР України · пункт 19.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "17acf3edf1537d72951adac333b810ba633af5bba850edfed71fb09f1a4947b6"
+    },
+    {
+      "question_id": 21006,
+      "explanation": "Несправні габаритні ліхтарі під час такої зупинки вимагають прибрати автомобіль за межі дороги або позначити його за пунктами 9.10–9.11.",
+      "reference_title": "ПДР України · пункт 19.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "5293c7fa4da5e2c6b1d18277799fa6d126b009f8f93b44886ab504c89ac25c1a"
+    },
+    {
+      "question_id": 21007,
+      "explanation": "За недостатньої видимості протитуманні фари можуть працювати окремо або разом із ближнім чи дальнім світлом.",
+      "reference_title": "ПДР України · пункт 19.5",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.5",
+      "checked_on": "2026-10-15",
+      "question_sha256": "5d93db9e7405f5d8567a46e3921128ca023f0b6242ba5c2761baf21bf15b925c"
+    },
+    {
+      "question_id": 21008,
+      "explanation": "У темну пору на неосвітленій дорозі протитуманні фари використовують разом із ближнім або дальнім світлом.",
+      "reference_title": "ПДР України · пункт 19.5",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/19",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "19.5",
+      "checked_on": "2026-10-15",
+      "question_sha256": "80f474f8f4a3a0da9222180760839e2a710adc66ad71664733f220058bc5d9b7"
+    },
+    {
+      "question_id": 22002,
+      "explanation": "Не можна в’їжджати на переїзд, якщо затор за ним змусить зупинитися на коліях.",
+      "reference_title": "ПДР України · пункт 20.5 г",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/20",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "20.5 г",
+      "checked_on": "2026-10-15",
+      "question_sha256": "825bbde4959154da95608a460b0916204e7c6af598ce2c0507a337ea1619980b"
+    },
+    {
+      "question_id": 22004,
+      "explanation": "Самовільно відкривати або об’їжджати шлагбаум заборонено. Водій не може самостійно скасувати обмеження руху через переїзд.",
+      "reference_title": "ПДР України · пункт 20.7",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/20",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "20.7",
+      "checked_on": "2026-10-15",
+      "question_sha256": "d897b7b1a2a26b4b3fe0cbfba1c1779202350f6a26eb2c281334ab490c886bdc"
+    },
+    {
+      "question_id": 22005,
+      "explanation": "На переїзді враховують усі засоби регулювання: чергового, шлагбаум, світлові й звукові сигнали, знаки та розмітку.",
+      "reference_title": "ПДР України · пункт 20.2",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/20",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "20.2",
+      "checked_on": "2026-10-15",
+      "question_sha256": "ed7857ad7a8b99dc961234f22a35785c62149109eb0f5de57ab58a70c76581ad"
+    },
+    {
+      "question_id": 22006,
+      "explanation": "На переїзді враховують усі засоби регулювання: чергового, шлагбаум, світлові й звукові сигнали, знаки та розмітку.",
+      "reference_title": "ПДР України · пункт 20.2",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/20",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "20.2",
+      "checked_on": "2026-10-15",
+      "question_sha256": "ed7857ad7a8b99dc961234f22a35785c62149109eb0f5de57ab58a70c76581ad"
+    },
+    {
+      "question_id": 23001,
+      "explanation": "Кількість пасажирів визначає технічна характеристика транспортного засобу. Пасажири також не повинні заважати водієві чи обмежувати оглядовість.",
+      "reference_title": "ПДР України · пункт 21.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/21",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "21.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "c1219026efdc994a6137dc985629ba16485fcea36fe0972a3ab728066625ed53"
+    },
+    {
+      "question_id": 23002,
+      "explanation": "Кількість пасажирів визначає технічна характеристика транспортного засобу. Пасажири також не повинні заважати водієві чи обмежувати оглядовість.",
+      "reference_title": "ПДР України · пункт 21.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/21",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "21.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "029839e868e69ef69d4a8c6b41e18ccf42c185cb36b30d0e79cdf1284916ebc5"
+    },
+    {
+      "question_id": 23004,
+      "explanation": "Двері можна відчиняти лише після зупинки; починати рух дозволено після їх повного зачинення.",
+      "reference_title": "ПДР України · пункт 21.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/21",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "21.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "98cb6e924a69e49b394f779381904e2c5577150f5e401fc888d7cb4bc400c67e"
+    },
+    {
+      "question_id": 26002,
+      "explanation": "Навчальна їзда у житловій зоні заборонена. Ця заборона також діє на автомагістралях і дорогах для автомобілів.",
+      "reference_title": "ПДР України · пункт 24.9",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/24",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "24.9",
+      "checked_on": "2026-10-15",
+      "question_sha256": "a428b69b11212a35f34375846cbb68fb0bf4eb958e1c8c7ecd4f6b4ac6675852"
+    },
+    {
+      "question_id": 26005,
+      "explanation": "Для навчання потрібна чинна медична довідка, що підтверджує відсутність протипоказань до керування.",
+      "reference_title": "ПДР України · пункт 24.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/24",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "24.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "b623411be498c29864879cbe7891fe1f3526e37749cdfb8c1858eefa9431ec32"
+    },
+    {
+      "question_id": 26006,
+      "explanation": "Початкові навички відпрацьовують на закритому майданчику, автодромі або в місці без інших учасників руху.",
+      "reference_title": "ПДР України · пункт 24.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/24",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "24.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "634c7f19699f66c7e06c6fa0b9e65e34597ea21418393a6aff062f198712b922"
+    },
+    {
+      "question_id": 27001,
+      "explanation": "Колона без оперативного супроводу позначається знаком «Колона» на кожному транспортному засобі та ввімкненим ближнім світлом.",
+      "reference_title": "ПДР України · пункт 25.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "a552fec5c91d93883e3e267c222b57af51d9b8949038b7aa7c1e5c189f0b2df2"
+    },
+    {
+      "question_id": 27002,
+      "explanation": "Оперативний супровід дозволяє не встановлювати знак «Колона»; вимога ввімкнути ближнє світло залишається.",
+      "reference_title": "ПДР України · пункт 25.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "d950bd8cd0a8de7bbe160c5640e7ad11e14874227b90e13ebc0a9f03065da399"
+    },
+    {
+      "question_id": 27003,
+      "explanation": "Колона рухається одним рядом ближче до правого краю. Виняток стосується колони з оперативним супроводом.",
+      "reference_title": "ПДР України · пункт 25.2",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.2",
+      "checked_on": "2026-10-15",
+      "question_sha256": "30b2d8e3b9b0b54da74496649ea77642336a73cf339934a47d0c6feb84946dfc"
+    },
+    {
+      "question_id": 27004,
+      "explanation": "Швидкість і дистанцію визначають старший колони або режим руху головної машини з дотриманням ПДР.",
+      "reference_title": "ПДР України · пункт 25.3",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.3",
+      "checked_on": "2026-10-15",
+      "question_sha256": "f0bad7e045a8b0f00ea4665ba95e837cd334b8db727a2a250ecd32663bbda98f"
+    },
+    {
+      "question_id": 27005,
+      "explanation": "Без супроводу колона їде одним рядом і ділиться на групи до п’яти транспортних засобів із проміжками для обгону.",
+      "reference_title": "ПДР України · пункт 25.2; 25.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.2; 25.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "284cc81b4b26c68eaa09c1eee281f853ecfc64a1991350e950c8398ebe04502c"
+    },
+    {
+      "question_id": 27006,
+      "explanation": "На час зупинки колони на дорозі аварійна сигналізація має працювати на всіх її транспортних засобах.",
+      "reference_title": "ПДР України · пункт 25.5",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.5",
+      "checked_on": "2026-10-15",
+      "question_sha256": "485141d29c5839e946ab91159bb249aca13675c70802aeb2c758508c21d1540a"
+    },
+    {
+      "question_id": 27007,
+      "explanation": "Сторонньому транспортному засобу заборонено займати місце для постійного руху в колоні.",
+      "reference_title": "ПДР України · пункт 25.6",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/25",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "25.6",
+      "checked_on": "2026-10-15",
+      "question_sha256": "7c3269494d51b11dc5703375d9a68145f8dc06462a32b7460fcd6619e9df8ca8"
+    },
+    {
+      "question_id": 28003,
+      "explanation": "В’їзд у пішохідну зону дозволений лише для перелічених у правилі випадків обслуговування, проживання, роботи або перевезення осіб з інвалідністю.",
+      "reference_title": "ПДР України · пункт 26.3",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/26",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "26.3",
+      "checked_on": "2026-10-15",
+      "question_sha256": "cbbd76e581b5d0979843c9abacdfe481325ae8ea193f9a010b15fc4ec45214cc"
+    },
+    {
+      "question_id": 28004,
+      "explanation": "Житлова зона не призначена для навчальної їзди: пункт 26.2 прямо її забороняє.",
+      "reference_title": "ПДР України · пункт 26.2 г",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/26",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "26.2 г",
+      "checked_on": "2026-10-15",
+      "question_sha256": "70921e5a677050ce0c52530110999626894b8586c88e6caae2c78b927cab94f8"
+    },
+    {
+      "question_id": 28006,
+      "explanation": "У житловій та пішохідній зоні пішоходи мають перевагу і можуть користуватися проїзною частиною.",
+      "reference_title": "ПДР України · пункт 26.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/26",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "26.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "fdf7a161230afbf1004d1924e66eee872e75b37f86fbd5393f5776610c942ed3"
+    },
+    {
+      "question_id": 28007,
+      "explanation": "Проїзд житловою зоною транзитом заборонений. Її не можна використовувати як скорочення маршруту.",
+      "reference_title": "ПДР України · пункт 26.2 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/26",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "26.2 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "d4389d76db700123bf6aecedba94ecd9003e28495e9935d486d4af8b2ec0844e"
+    },
+    {
+      "question_id": 29002,
+      "explanation": "На автомагістралі заборонено рух транспортних засобів, чия технічна або фактична можливість руху становить менше 40 км/год, крім спеціально обладнаних місць.",
+      "reference_title": "ПДР України · пункт 27.3",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/27",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "27.3",
+      "checked_on": "2026-10-15",
+      "question_sha256": "00076684621a8e69b327005f4bfa6588c01af060860528e70fd8c7a033780845"
+    },
+    {
+      "question_id": 29004,
+      "explanation": "На дорогах для автомобілів зупиняються у спеціальних місцях стоянки чи відпочинку, позначених відповідними знаками.",
+      "reference_title": "ПДР України · пункт 27.2 в",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/27",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "27.2 в",
+      "checked_on": "2026-10-15",
+      "question_sha256": "6ce106facd4d81da6c6bbf3d65bf448070524c2bece61991d772e1c32aaf56bf"
+    },
+    {
+      "question_id": 29005,
+      "explanation": "Технологічний розрив розділювальної смуги не дає права на розворот: на автомагістралі такий маневр заборонений.",
+      "reference_title": "ПДР України · пункт 27.2 г",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/27",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "27.2 г",
+      "checked_on": "2026-10-15",
+      "question_sha256": "c5915a1e94a74c3831ca5680eeac3208b73feb89002c07787852df2ed4da0fd1"
+    },
+    {
+      "question_id": 29006,
+      "explanation": "На автомагістралі пішоходи перетинають проїзну частину лише надземним або підземним переходом.",
+      "reference_title": "ПДР України · пункт 27.4",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/27",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "27.4",
+      "checked_on": "2026-10-15",
+      "question_sha256": "d4aa3ee1469f293ad4777cda276f74933049cf3674ab76a14abb4418a7e81f52"
+    },
+    {
+      "question_id": 29008,
+      "explanation": "Під час в’їзду на автомагістраль або дорогу для автомобілів поступаються тим, хто вже нею рухається.",
+      "reference_title": "ПДР України · пункт 27.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/27",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "27.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "88d430fb6c58314d9955f767b1711d4ea2796d3b8ed4829423a37fde71192d7f"
+    },
+    {
+      "question_id": 30001,
+      "explanation": "На гірській дорозі заборонене буксирування на гнучкому зчепленні.",
+      "reference_title": "ПДР України · пункт 28.3 б",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "28.3 б",
+      "checked_on": "2026-10-15",
+      "question_sha256": "959b6460dc6269329ac9bdd63c6222af7e628988bc5f81d9dec89d668128a19f"
+    },
+    {
+      "question_id": 30002,
+      "explanation": "За утрудненого зустрічного роз’їзду на позначеній гірській ділянці поступається водій, який рухається вниз.",
+      "reference_title": "ПДР України · пункт 28.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "28.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "370b32c0e0b3d5b5d8bf6d9cdaa759446e61179491879eec6de41cf84613b0a0"
+    },
+    {
+      "question_id": 30003,
+      "explanation": "За утрудненого зустрічного роз’їзду на позначеній гірській ділянці поступається водій, який рухається вниз.",
+      "reference_title": "ПДР України · пункт 28.1",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "28.1",
+      "checked_on": "2026-10-15",
+      "question_sha256": "f50a4416a9bc88b55ceb263d8afefc928f21e51a95efd32a70d52b6828a39c78"
+    },
+    {
+      "question_id": 30005,
+      "explanation": "На гірській дорозі не можна рухатися з непрацюючим двигуном або вимкненими зчепленням чи передачею.",
+      "reference_title": "ПДР України · пункт 28.3 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "28.3 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "51e44cfbd5031053fff991673bc307245adde4a2d662cbf9b648ea6895c0d16e"
+    },
+    {
+      "question_id": 30006,
+      "explanation": "На гірській дорозі не можна рухатися з непрацюючим двигуном або вимкненими зчепленням чи передачею.",
+      "reference_title": "ПДР України · пункт 28.3 а",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "28.3 а",
+      "checked_on": "2026-10-15",
+      "question_sha256": "eebb23b973f34ba95d9cf2b81def3e55d918f2ccc863fb3375afcacc54626c65"
+    },
+    {
+      "question_id": 30008,
+      "explanation": "Під час ожеледиці на гірській дорозі заборонене будь-яке буксирування.",
+      "reference_title": "ПДР України · пункт 28.3 в",
+      "reference_url": "https://pdr.infotech.gov.ua/theory/rules/28",
+      "reference_text": "Текст відповідного пункту ПДР на державному сервісі ДП «Інфотех» МВС України.",
+      "rule": "28.3 в",
+      "checked_on": "2026-10-15",
+      "question_sha256": "23a105d325db94ff7eb74d298f9e96b50497a0ab246653e7c5437482fb158151"
+    }
+  ]
+}

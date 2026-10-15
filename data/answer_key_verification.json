@@ -1,0 +1,81 @@
+{
+  "source_file": "data/sources/answers_2025_225.pdf",
+  "source_sha256": "40d2db5467af027c3e806db51bba9517be2e8487a8ad2d22a2bebf8c3830ccc6",
+  "source_order": {
+    "number": "225",
+    "date": "2025-10-29"
+  },
+  "questions": 2332,
+  "sections": 65,
+  "coverage": "Exact section and question-number equality with data/question_manifest.json; no missing or extra answers.",
+  "method": "Table grid detection and two OCR passes; every current-source answer cell visually checked against labeled verification sheets. Faint final-page values independently transcribed and corroborated with the earlier official vector key.",
+  "visual_review": {
+    "pages_1_through_5": "All source digits and candidate values reviewed; four corrections applied.",
+    "pages_6_through_10": "All source digits and candidate values independently reviewed; two corrections applied.",
+    "page_11": "All 177 answers independently transcribed from the current scan; all matched the earlier official key."
+  },
+  "corrected_ocr_entries": [
+    {
+      "section": "1",
+      "question": 39,
+      "ocr_candidate": null,
+      "verified_answer": 1,
+      "verification": "Visually read from the corresponding cell of the current official scanned answer table."
+    },
+    {
+      "section": "14",
+      "question": 47,
+      "ocr_candidate": null,
+      "verified_answer": 2,
+      "verification": "Visually read from the corresponding cell of the current official scanned answer table."
+    },
+    {
+      "section": "19",
+      "question": 26,
+      "ocr_candidate": 5,
+      "verified_answer": 3,
+      "verification": "Visually read from the corresponding cell of the current official scanned answer table."
+    },
+    {
+      "section": "20",
+      "question": 6,
+      "ocr_candidate": 1,
+      "verified_answer": 4,
+      "verification": "Visually read from the corresponding cell of the current official scanned answer table."
+    },
+    {
+      "section": "33",
+      "question": 293,
+      "ocr_candidate": 2,
+      "verified_answer": 5,
+      "verification": "Visually read from the corresponding cell of the current official scanned answer table."
+    },
+    {
+      "section": "33",
+      "question": 333,
+      "ocr_candidate": 3,
+      "verified_answer": 5,
+      "verification": "Visually read from the corresponding cell of the current official scanned answer table."
+    }
+  ],
+  "faint_cell_corroboration": [
+    {
+      "section": "53",
+      "question": 39,
+      "verified_answer": 4,
+      "reason": "Current scan loses the left stroke of the printed 4; earlier official vector key and current question options independently confirm 4."
+    },
+    {
+      "section": "62",
+      "question": 6,
+      "verified_answer": 4,
+      "reason": "Current scan loses the left stroke of the printed 4; earlier official vector key and current question options independently confirm 4."
+    }
+  ],
+  "supplemental_reference_url": "https://hsc.gov.ua/wp-content/uploads/2021/12/Numeratsiya-vidpovidej-na-pitannya-u-formati-HL-3.pdf",
+  "supplemental_reference_usage": "Corroboration only; older sections differ from the current bank and were not substituted wholesale.",
+  "supplemental_transcripts": [
+    "data/sources/answers_legacy_reference_web_start.txt",
+    "data/sources/answers_legacy_reference_web.txt"
+  ]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <color name="window_background">#202322</color>
+    <color name="theme_accent">#C7B98B</color>
+    <color name="theme_on_accent">#202322</color>
+</resources>

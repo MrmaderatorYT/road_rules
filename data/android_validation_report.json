@@ -1,0 +1,36 @@
+{
+  "version_name": "1.1",
+  "version_code": 2,
+  "device": "Pixel 7a",
+  "device_instrumentation_tests_passed": 27,
+  "unit_logic_tests_passed": 18,
+  "unit_tests_including_template": 19,
+  "lint_errors": 0,
+  "build": "passed",
+  "tested_behaviors": [
+    "complete question database and images",
+    "category filter and 10/4/4/2 ticket generation",
+    "non-destructive v1 to v2 progress migration",
+    "spaced review scheduling",
+    "idempotent atomic exam result recording",
+    "exam deadline survives activity recreation",
+    "exam feedback hidden until completion",
+    "skipped question navigation",
+    "expired exam and read-only answer review"
+  ],
+  "manual_visual_checks": [
+    "portrait with font scale 1.3",
+    "landscape with font scale 1.3"
+  ],
+  "original_device_settings_restored": {
+    "font_scale": "1.0",
+    "user_rotation": "lock 0"
+  },
+  "question_guidance_count": 70,
+  "topic_reference_count": 65,
+  "apk_bytes": 48681402,
+  "apk_sha256": "6101c923f1baec555313dda5936ddf547a8f733ad84a8284ed34d99f182be5e0",
+  "database_sha256": "efd3201ce563e5e2b5a7be9d903b436f2b5a5ac23ef2b4e26fce011baa9685be",
+  "embedded_images_verified": 1166,
+  "instrumentation_log": "app/build/device-final-tests.txt"
+}

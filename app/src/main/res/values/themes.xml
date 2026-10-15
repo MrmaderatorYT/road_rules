@@ -1,0 +1,10 @@
+<resources>
+    <style name="Base.Theme.ПДРТести" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/theme_accent</item>
+        <item name="colorOnPrimary">@color/theme_on_accent</item>
+        <item name="android:colorAccent">@color/theme_accent</item>
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="Theme.ПДРТести" parent="Base.Theme.ПДРТести" />
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <item name="home_category" type="id" />
+    <item name="home_exam" type="id" />
+    <item name="home_topics" type="id" />
+    <item name="home_due" type="id" />
+    <item name="home_search" type="id" />
+    <item name="home_progress" type="id" />
+    <item name="question_text" type="id" />
+    <item name="question_answer_1" type="id" />
+    <item name="question_answer_2" type="id" />
+    <item name="question_answer_3" type="id" />
+    <item name="question_answer_4" type="id" />
+    <item name="question_answer_5" type="id" />
+    <item name="question_next" type="id" />
+    <item name="question_previous" type="id" />
+    <item name="question_skip" type="id" />
+    <item name="question_finish" type="id" />
+    <item name="question_map" type="id" />
+    <item name="question_favorite" type="id" />
+    <item name="screen_title" type="id" />
+    <item name="exam_timer" type="id" />
+    <item name="result_score" type="id" />
+    <item name="result_status" type="id" />
+    <item name="search_input" type="id" />
+    <item name="question_guidance" type="id" />
+</resources>
