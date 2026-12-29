@@ -1,0 +1,19 @@
+# Збірка
+.gradle/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+
+# Локальні налаштування
+local.properties
+.DS_Store
+
+# Ключі підпису й паролі
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing.properties
